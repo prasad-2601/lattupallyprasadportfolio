@@ -37,9 +37,11 @@ export const Resume = () => {
                 qualifications in a single document.
               </p>
 
-              <Button size="lg" className="glow-box">
-                <Download className="w-5 h-5 mr-2" />
-                Download Resume
+              <Button size="lg" className="glow-box" asChild>
+                <a href="/Bhanuprasadlattupally.pdf" download="Bhanu_Prasad_Lattupally_Resume.pdf">
+                  <Download className="w-5 h-5 mr-2" />
+                  Download Resume
+                </a>
               </Button>
             </div>
           </div>
