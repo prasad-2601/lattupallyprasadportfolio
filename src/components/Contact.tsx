@@ -10,14 +10,14 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "bhanuprasad@example.com",
-    href: "mailto:bhanuprasad@example.com",
+    value: "bhanuprasadlattupally@gmail.com",
+    href: "mailto:bhanuprasadlattupally@gmail.com",
   },
   {
     icon: Phone,
     label: "Phone",
-    value: "+91 XXXXX XXXXX",
-    href: "tel:+91XXXXXXXXXX",
+    value: "+91 6305385490",
+    href: "tel:+916305385490",
   },
   {
     icon: MapPin,
@@ -28,9 +28,9 @@ const contactInfo = [
 ];
 
 const socialLinks = [
-  { icon: Github, href: "https://github.com", label: "GitHub" },
-  { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-  { icon: Mail, href: "mailto:bhanuprasad@example.com", label: "Email" },
+  { icon: Github, href: "https://github.com/prasad-2601", label: "GitHub" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/bhanuprasad-lattupally-b02060377", label: "LinkedIn" },
+  { icon: Mail, href: "mailto:bhanuprasadlattupally@gmail.com", label: "Email" },
 ];
 
 export const Contact = () => {

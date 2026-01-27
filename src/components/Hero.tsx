@@ -43,8 +43,8 @@ export const Hero = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto"
           >
-            Hi, I'm <span className="text-foreground font-semibold">Bhanu Prasad Lattupally</span> — 
-            an aspiring AI/ML Engineer and Data Science student passionate about building 
+            Hi, I'm <span className="text-foreground font-semibold">Lattupally Bhanu Prasad</span> — 
+            an aspiring AI Engineer and Data Science student passionate about building 
             intelligent systems that solve real-world problems.
           </motion.p>
 
@@ -69,7 +69,7 @@ export const Hero = () => {
             className="flex items-center justify-center gap-6"
           >
             <a
-              href="https://github.com"
+              href="https://github.com/prasad-2601"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-primary transition-colors"
@@ -77,7 +77,7 @@ export const Hero = () => {
               <Github className="w-6 h-6" />
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/bhanuprasad-lattupally-b02060377"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-primary transition-colors"
@@ -85,7 +85,7 @@ export const Hero = () => {
               <Linkedin className="w-6 h-6" />
             </a>
             <a
-              href="mailto:contact@example.com"
+              href="mailto:bhanuprasadlattupally@gmail.com"
               className="text-muted-foreground hover:text-primary transition-colors"
             >
               <Mail className="w-6 h-6" />
