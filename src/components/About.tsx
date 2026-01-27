@@ -7,7 +7,7 @@ const highlights = [
   {
     icon: GraduationCap,
     title: "Education",
-    description: "B.Tech in CSE (Data Science) at CVR College of Engineering, 2023–2027",
+    description: "B.Tech in AI & Data Science at CVR College of Engineering, 2023–2027",
   },
   {
     icon: MapPin,
@@ -17,7 +17,7 @@ const highlights = [
   {
     icon: Briefcase,
     title: "Focus",
-    description: "AI/ML Engineering & Data Science",
+    description: "AI Engineering & Data Science",
   },
   {
     icon: Heart,
@@ -57,16 +57,22 @@ export const About = () => {
               className="space-y-6"
             >
               <p className="text-muted-foreground leading-relaxed">
-                I'm a passionate Computer Science student specializing in Data Science, 
-                with a deep interest in Artificial Intelligence and Machine Learning. 
-                Currently pursuing my B.Tech at CVR College of Engineering, I'm dedicated 
-                to understanding how data can be transformed into actionable insights.
+                I'm Lattupally Bhanu Prasad, a dedicated Computer Science student specializing 
+                in AI & Data Science at CVR College of Engineering. I firmly believe that the 
+                best way to learn is by experiencing the work firsthand. Rather than just 
+                absorbing theory, I dive into hands-on projects that challenge me to think 
+                critically and solve real problems. This experiential approach has shaped my 
+                understanding of machine learning, deep learning, and data analytics.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                My journey in tech has led me to explore various domains—from building 
-                CNN-based image recognition systems to developing NLP-powered applications. 
-                I believe in continuous learning and applying theoretical knowledge to 
-                solve real-world challenges.
+                From building CNN-based facial expression recognition systems to developing 
+                NLP-powered tourism guides, each project has been a stepping stone in my 
+                learning journey. I embrace failures as lessons and celebrate small wins as 
+                motivation to push further. My curiosity drives me to explore cutting-edge 
+                technologies, while my practical mindset ensures I can translate ideas into 
+                working solutions. I'm always eager to collaborate, learn from industry 
+                professionals, and contribute meaningfully to innovative projects that make 
+                a real-world impact.
               </p>
               <div className="flex flex-wrap gap-3">
                 {["Problem Solver", "Team Player", "Quick Learner", "Adaptable"].map(
