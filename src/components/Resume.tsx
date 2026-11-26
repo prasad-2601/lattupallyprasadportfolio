@@ -2,6 +2,7 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Download, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import resumeAsset from "@/assets/resume.pdf.asset.json";
 
 export const Resume = () => {
   const ref = useRef(null);
@@ -38,7 +39,7 @@ export const Resume = () => {
               </p>
 
               <Button size="lg" className="glow-box" asChild>
-                <a href="/Bhanuprasadlattupally.pdf" download="Bhanu_Prasad_Lattupally_Resume.pdf">
+                <a href={resumeAsset.url} download="Bhanu_Prasad_Lattupally_Resume.pdf">
                   <Download className="w-5 h-5 mr-2" />
                   Download Resume
                 </a>

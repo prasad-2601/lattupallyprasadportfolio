@@ -1,0 +1,1 @@
+Store uploaded downloadable media as Lovable CDN asset pointers rather than bundled binaries, keeping visitor-facing assets out of the source tree.
